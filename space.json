@@ -1,0 +1,8 @@
+{
+  "description": "Página de vendas do Evolution Kids: 180 atividades imprimíveis de alfabetização para crianças de 4 a 7 anos, com amostras do material, Carta aos Pais, garantia de 7 dias e botão de compra.",
+  "entry": "index.html",
+  "name": "Evolution Kids Pagina",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "evolution-kids-pagina"
+}

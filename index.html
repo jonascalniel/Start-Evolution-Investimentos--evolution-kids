@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Evolution Kids: 180 atividades imprimíveis de alfabetização para crianças de 4 a 7 anos, sem tela, com plano de 30 dias e guia para o adulto. R$ 19,90, garantia de 7 dias." />
+    <link rel="icon" href="data:," />
+    <title>Evolution Kids — 180 atividades de alfabetização para fazer em casa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --navy: #0a2463;
+        --navy-deep: #06173f;
+        --yellow: #ffb703;
+        --yellow-soft: #ffd166;
+        --red: #ef476f;
+        --red-deep: #d90429;
+        --teal: #06a5b8;
+        --green: #2a9d3f;
+        --bg: #fdfbf5;
+        --surface: #ffffff;
+        --surface-2: #f2f5fc;
+        --ink: #17233f;
+        --ink-soft: #4a5878;
+        --line: #dde4f2;
+        --cta: #e63946;
+        --cta-dark: #c1121f;
+        --shadow: 0 14px 34px rgba(10, 36, 99, 0.14);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1128;
+          --surface: #131d3d;
+          --surface-2: #0f1833;
+          --ink: #f2f5ff;
+          --ink-soft: #b9c4e4;
+          --line: #2a3866;
+          --shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Nunito", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        padding-bottom: calc(84px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      @media (min-width: 900px) { body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); } }
+      h1, h2, h3 { font-family: "Baloo 2", "Nunito", sans-serif; line-height: 1.15; margin: 0; }
+      p { margin: 0; }
+      img { max-width: 100%; display: block; }
+      .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+      section { padding: 64px 0; }
+      .section-title { font-size: clamp(1.7rem, 4.5vw, 2.5rem); font-weight: 800; text-align: center; }
+      .section-sub { text-align: center; color: var(--ink-soft); max-width: 680px; margin: 14px auto 0; font-size: 1.05rem; font-weight: 600; }
+      .highlight { color: var(--red-deep); }
+      @media (prefers-color-scheme: dark) { .highlight { color: #ff8fa3; } }
+
+      /* ---------- CTA ---------- */
+      .cta {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        background: linear-gradient(180deg, var(--cta), var(--cta-dark));
+        color: #fff; text-decoration: none; font-weight: 900;
+        font-size: 1.12rem; padding: 17px 32px; border-radius: 999px;
+        box-shadow: 0 10px 24px rgba(193, 18, 31, 0.35), inset 0 2px 0 rgba(255,255,255,.35);
+        min-height: 56px; text-align: center;
+        transition: transform .15s ease, box-shadow .15s ease;
+      }
+      .cta:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(193,18,31,.42), inset 0 2px 0 rgba(255,255,255,.35); }
+      .cta:active { transform: translateY(0); }
+      .cta-note { font-size: .92rem; font-weight: 700; opacity: .85; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background:
+          radial-gradient(900px 480px at 85% -10%, rgba(255,183,3,.28), transparent 60%),
+          radial-gradient(700px 420px at -10% 110%, rgba(6,165,184,.30), transparent 60%),
+          linear-gradient(160deg, #12307e 0%, var(--navy) 45%, var(--navy-deep) 100%);
+        color: #fff; padding: 52px 0 64px; position: relative; overflow: hidden;
+      }
+      .hero .stars { position: absolute; inset: 0; pointer-events: none; opacity: .8; }
+      .hero-grid { display: grid; gap: 40px; align-items: center; position: relative; }
+      @media (min-width: 900px) { .hero-grid { grid-template-columns: 1.08fr .92fr; } }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(255,183,3,.16); border: 1.5px solid rgba(255,209,102,.65);
+        color: var(--yellow-soft); font-weight: 900; font-size: .9rem;
+        padding: 7px 16px; border-radius: 999px; margin-bottom: 20px;
+      }
+      .hero h1 { font-size: clamp(2rem, 6vw, 3.35rem); font-weight: 800; }
+      .hero h1 .amarelo { color: var(--yellow); }
+      .hero h1 .vermelho { color: #ff8fa3; }
+      .hero .sub { margin-top: 18px; font-size: 1.14rem; font-weight: 600; color: #dbe4ff; max-width: 560px; }
+      .hero .sub strong { color: #fff; }
+      .hero-cta { margin-top: 30px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+      .hero-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; list-style: none; padding: 0; }
+      .hero-chips li {
+        background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.28);
+        border-radius: 999px; padding: 8px 16px; font-weight: 800; font-size: .92rem;
+        display: inline-flex; align-items: center; gap: 8px;
+      }
+      .hero-chips svg { flex: none; }
+      .hero-cover { position: relative; max-width: 520px; margin-inline: auto; width: 100%; align-self: center; }
+      .hero-cover img { border-radius: 26px; box-shadow: 0 30px 60px rgba(0,0,0,.5); border: 4px solid rgba(255,209,102,.55); width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+      .price-sticker {
+        position: absolute; right: -8px; bottom: 26px;
+        background: var(--yellow); color: var(--navy-deep);
+        border-radius: 18px; padding: 12px 20px; text-align: center;
+        transform: rotate(-4deg); box-shadow: 0 12px 26px rgba(0,0,0,.35);
+        border: 3px dashed rgba(10,36,99,.45);
+      }
+      .price-sticker .de { font-size: .8rem; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
+      .price-sticker .valor { font-family: "Baloo 2", sans-serif; font-size: 2rem; font-weight: 800; line-height: 1; }
+      .price-sticker .unico { font-size: .82rem; font-weight: 800; }
+
+      /* ---------- Dor ---------- */
+      .pain-grid { display: grid; gap: 18px; margin-top: 40px; }
+      @media (min-width: 760px) { .pain-grid { grid-template-columns: 1fr 1fr; } }
+      .pain-card {
+        background: var(--surface); border: 1.5px solid var(--line); border-radius: 20px;
+        padding: 24px 26px; display: flex; gap: 16px; align-items: flex-start;
+        box-shadow: var(--shadow);
+      }
+      .pain-icon {
+        flex: none; width: 48px; height: 48px; border-radius: 14px;
+        display: grid; place-items: center; color: #fff;
+      }
+      .pain-card p { font-weight: 700; font-size: 1.02rem; }
+      .pain-close { text-align: center; max-width: 720px; margin: 36px auto 0; font-size: 1.1rem; font-weight: 700; color: var(--ink-soft); }
+      .pain-close strong { color: var(--ink); }
+
+      /* ---------- Amostra ---------- */
+      .samples { background: var(--surface-2); }
+      .sample-viewer { margin-top: 42px; display: grid; gap: 26px; align-items: start; }
+      @media (min-width: 900px) { .sample-viewer { grid-template-columns: .95fr 1.05fr; } }
+      .sample-stage {
+        background: #fff; border-radius: 22px; padding: 18px;
+        box-shadow: var(--shadow); border: 1.5px solid var(--line);
+      }
+      .sample-stage img { border-radius: 12px; width: 100%; aspect-ratio: 595 / 842; object-fit: contain; background: #fff; }
+      .sample-caption { margin-top: 16px; text-align: center; }
+      .sample-caption .trilha { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.2rem; }
+      .sample-caption .desc { color: var(--ink-soft); font-weight: 600; font-size: .98rem; margin-top: 4px; }
+      .sample-tabs { display: grid; gap: 12px; }
+      .sample-tab {
+        display: flex; align-items: center; gap: 16px; text-align: left;
+        background: var(--surface); border: 2px solid var(--line); border-radius: 18px;
+        padding: 12px 16px; cursor: pointer; font: inherit; color: var(--ink);
+        min-height: 72px; transition: border-color .15s ease, transform .15s ease;
+      }
+      .sample-tab:hover { transform: translateX(4px); }
+      .sample-tab[aria-selected="true"] { border-color: var(--yellow); box-shadow: 0 8px 20px rgba(255,183,3,.28); }
+      .sample-tab img { width: 46px; height: 65px; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid var(--line); flex: none; }
+      .sample-tab .t-nome { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+      .sample-tab .t-desc { color: var(--ink-soft); font-weight: 600; font-size: .92rem; }
+      .sample-note { text-align: center; margin-top: 26px; font-weight: 700; color: var(--ink-soft); }
+
+      /* ---------- Trilhas ---------- */
+      .trails-grid { display: grid; gap: 18px; margin-top: 42px; }
+      @media (min-width: 640px) { .trails-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 980px) { .trails-grid { grid-template-columns: repeat(3, 1fr); } }
+      .trail {
+        background: var(--surface); border: 1.5px solid var(--line); border-radius: 22px;
+        padding: 26px; box-shadow: var(--shadow); position: relative; overflow: hidden;
+      }
+      .trail::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: var(--cor, var(--yellow)); }
+      .trail .num {
+        font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 2.3rem; line-height: 1;
+        color: var(--cor, var(--yellow));
+      }
+      .trail h3 { font-size: 1.28rem; font-weight: 800; margin-top: 8px; }
+      .trail p { color: var(--ink-soft); font-weight: 600; margin-top: 8px; font-size: .99rem; }
+      .trail.bonus { background: linear-gradient(150deg, var(--navy), var(--navy-deep)); color: #fff; border-color: transparent; }
+      .trail.bonus p { color: #cdd9fb; }
+      .trail.bonus .num { color: var(--yellow); }
+      .trail.bonus ul { margin: 10px 0 0; padding-left: 20px; font-weight: 700; color: #e6edff; }
+      .trail.bonus li { margin-top: 4px; }
+
+      /* ---------- Como funciona ---------- */
+      .how { background: var(--surface-2); }
+      .steps { display: grid; gap: 18px; margin-top: 42px; counter-reset: passo; }
+      @media (min-width: 760px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 1080px) { .steps { grid-template-columns: repeat(4, 1fr); } }
+      .step { background: var(--surface); border: 1.5px solid var(--line); border-radius: 22px; padding: 28px 24px; box-shadow: var(--shadow); }
+      .step .bola {
+        width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+        font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.4rem; color: #fff;
+        background: var(--cor, var(--teal)); margin-bottom: 16px;
+      }
+      .step h3 { font-size: 1.18rem; font-weight: 800; }
+      .step p { color: var(--ink-soft); font-weight: 600; margin-top: 8px; font-size: .98rem; }
+
+      /* ---------- Carta ---------- */
+      .letter {
+        max-width: 820px; margin: 42px auto 0; background: var(--surface);
+        border: 1.5px solid var(--line); border-radius: 26px; box-shadow: var(--shadow);
+        padding: clamp(28px, 5vw, 52px); position: relative;
+      }
+      .letter::before {
+        content: ""; position: absolute; inset: 14px; border: 2px dashed var(--yellow);
+        border-radius: 18px; pointer-events: none; opacity: .65;
+      }
+      .letter .selo {
+        width: 64px; height: 64px; margin: 0 auto 18px; border-radius: 50%;
+        background: radial-gradient(circle at 35% 30%, var(--yellow-soft), var(--yellow));
+        display: grid; place-items: center; box-shadow: 0 8px 18px rgba(255,183,3,.4);
+      }
+      .letter p { font-size: 1.06rem; font-weight: 600; margin-top: 16px; }
+      .letter p:first-of-type { margin-top: 0; }
+      .letter ul { margin: 14px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+      .letter li { display: flex; gap: 12px; align-items: flex-start; font-weight: 700; }
+      .letter li svg { flex: none; margin-top: 3px; }
+      .letter .assinatura { font-family: "Baloo 2", sans-serif; font-size: 1.25rem; font-weight: 800; color: var(--navy); margin-top: 26px; }
+      @media (prefers-color-scheme: dark) { .letter .assinatura { color: var(--yellow-soft); } }
+
+      /* ---------- Para quem ---------- */
+      .who-grid { display: grid; gap: 18px; margin-top: 42px; }
+      @media (min-width: 820px) { .who-grid { grid-template-columns: 1fr 1fr; } }
+      .who { border-radius: 24px; padding: 30px; border: 1.5px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
+      .who h3 { font-size: 1.35rem; font-weight: 800; display: flex; align-items: center; gap: 12px; }
+      .who ul { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; }
+      .who li { display: flex; gap: 12px; align-items: flex-start; font-weight: 700; }
+      .who li svg { flex: none; margin-top: 3px; }
+      .who.sim h3 { color: var(--green); }
+      .who.nao h3 { color: var(--red-deep); }
+      @media (prefers-color-scheme: dark) { .who.nao h3 { color: #ff8fa3; } .who.sim h3 { color: #6fdc8c; } }
+
+      /* ---------- Oferta ---------- */
+      .offer {
+        background:
+          radial-gradient(760px 420px at 90% 0%, rgba(255,183,3,.25), transparent 60%),
+          linear-gradient(160deg, #12307e, var(--navy-deep));
+        color: #fff;
+      }
+      .offer .section-sub { color: #cdd9fb; }
+      .offer-card {
+        max-width: 640px; margin: 42px auto 0; background: var(--surface); color: var(--ink);
+        border-radius: 28px; padding: clamp(28px, 5vw, 44px); text-align: center;
+        box-shadow: 0 30px 60px rgba(0,0,0,.4); border: 4px solid var(--yellow);
+      }
+      .offer-card ul { list-style: none; margin: 0 0 24px; padding: 0; text-align: left; display: grid; gap: 11px; }
+      .offer-card li { display: flex; gap: 12px; align-items: flex-start; font-weight: 700; }
+      .offer-card li svg { flex: none; margin-top: 3px; }
+      .offer-price { font-family: "Baloo 2", sans-serif; }
+      .offer-price .cifrao { font-size: 1.5rem; font-weight: 800; vertical-align: top; }
+      .offer-price .valor { font-size: 4rem; font-weight: 800; line-height: 1; color: var(--navy); }
+      @media (prefers-color-scheme: dark) { .offer-price .valor { color: var(--yellow-soft); } }
+      .offer-price .condicao { display: block; font-family: "Nunito", sans-serif; font-weight: 800; color: var(--ink-soft); margin-top: 6px; }
+      .offer-card .cta { margin-top: 24px; width: 100%; font-size: 1.2rem; padding: 19px 24px; }
+      .offer-card .cta-note { margin-top: 14px; color: var(--ink-soft); display: block; }
+      .guarantee {
+        max-width: 640px; margin: 26px auto 0; display: flex; gap: 20px; align-items: center;
+        background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,209,102,.55);
+        border-radius: 24px; padding: 24px 28px;
+      }
+      .guarantee .selo-g {
+        flex: none; width: 92px; height: 92px; border-radius: 50%;
+        background: radial-gradient(circle at 35% 30%, var(--yellow-soft), var(--yellow) 70%);
+        color: var(--navy-deep); display: grid; place-items: center; text-align: center;
+        font-family: "Baloo 2", sans-serif; font-weight: 800; line-height: 1.05;
+        border: 3px dashed rgba(10,36,99,.5); transform: rotate(-6deg);
+      }
+      .guarantee .selo-g .n { font-size: 1.9rem; display: block; }
+      .guarantee .selo-g .d { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
+      .guarantee h3 { font-size: 1.3rem; font-weight: 800; }
+      .guarantee p { color: #dbe4ff; font-weight: 600; margin-top: 6px; }
+      @media (max-width: 560px) { .guarantee { flex-direction: column; text-align: center; } }
+
+      /* ---------- FAQ ---------- */
+      .faq { max-width: 820px; margin: 42px auto 0; display: grid; gap: 14px; }
+      .faq details {
+        background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px;
+        box-shadow: var(--shadow); overflow: hidden;
+      }
+      .faq summary {
+        cursor: pointer; list-style: none; padding: 20px 24px; min-height: 64px;
+        font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.1rem;
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary .seta {
+        flex: none; width: 34px; height: 34px; border-radius: 50%;
+        background: var(--surface-2); display: grid; place-items: center;
+        transition: transform .2s ease;
+      }
+      .faq details[open ] summary .seta { transform: rotate(180deg); }
+      .faq .resposta { padding: 0 24px 22px; color: var(--ink-soft); font-weight: 600; }
+
+      /* ---------- Final ---------- */
+      .final { text-align: center; }
+      .final .section-sub { margin-bottom: 32px; }
+      footer {
+        border-top: 1.5px solid var(--line); padding: 34px 0 44px;
+        text-align: center; color: var(--ink-soft); font-weight: 600; font-size: .92rem;
+      }
+      footer .nome { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--ink); margin-bottom: 8px; }
+      footer p { max-width: 760px; margin: 6px auto 0; }
+
+      /* ---------- Barra fixa (celular) ---------- */
+      .sticky-bar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border-top: 1.5px solid var(--line);
+        padding: 12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        display: flex; align-items: center; gap: 14px;
+      }
+      @media (min-width: 900px) { .sticky-bar { display: none; } }
+      .sticky-bar .preco { line-height: 1.1; }
+      .sticky-bar .preco .v { font-family: "Baloo 2", sans-serif; font-weight: 800; font-size: 1.45rem; }
+      .sticky-bar .preco .c { font-size: .8rem; font-weight: 800; color: var(--ink-soft); }
+      .sticky-bar .cta { flex: 1; padding: 15px 18px; font-size: 1.05rem; }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .cta, .sample-tab, .faq summary .seta { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero">
+      <svg class="stars" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 600">
+        <g fill="#ffd166">
+          <circle cx="90" cy="70" r="3"/><circle cx="240" cy="150" r="2.4"/><circle cx="420" cy="60" r="2.8"/>
+          <circle cx="640" cy="110" r="2.2"/><circle cx="820" cy="50" r="3"/><circle cx="1060" cy="130" r="2.6"/>
+          <circle cx="150" cy="430" r="2.4"/><circle cx="540" cy="520" r="2.8"/><circle cx="1120" cy="470" r="3"/>
+          <path d="M330 96l3.5 8 8.5 1-6 6 1.5 8.5-7.5-4-7.5 4L324 111l-6-6 8.5-1z"/>
+          <path d="M950 300l3.5 8 8.5 1-6 6 1.5 8.5-7.5-4-7.5 4L944 315l-6-6 8.5-1z"/>
+          <path d="M70 260l3 7 7.5.8-5.3 5.2 1.3 7.5-6.5-3.5-6.5 3.5 1.3-7.5L60.5 267.8 68 267z"/>
+        </g>
+      </svg>
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
+            Para crianças de 4 a 7 anos
+          </span>
+          <h1>180 atividades imprimíveis para praticar <span class="amarelo">letras, sons e sílabas</span> em casa — <span class="vermelho">sem tela</span> e sem você montar nada</h1>
+          <p class="sub">Um kit progressivo de alfabetização com <strong>plano de uso de 30 dias</strong> e <strong>guia para o adulto</strong>. Imprima, sente junto por 10 a 20 minutos e veja a prática virar rotina.</p>
+          <div class="hero-cta">
+            <a class="cta" href="https://go.hotmart.com/A109083485G" target="_blank" rel="noopener">Quero o Evolution Kids — R$ 19,90</a>
+            <span class="cta-note">Acesso imediato ao PDF após a confirmação do pagamento. Imprima quantas vezes quiser.</span>
+          </div>
+          <ul class="hero-chips">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>186 páginas em PDF A4</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>7 trilhas progressivas</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Colorido ou preto e branco</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Garantia de 7 dias</li>
+          </ul>
+        </div>
+        <div class="hero-cover">
+          <img src="assets/capa.jpg" alt="Capa do Evolution Kids: letras ABC coloridas, foguete, lápis e caderno aberto, com o selo de 180 atividades de alfabetização para fazer em casa" width="1024" height="1024" />
+          <div class="price-sticker" aria-hidden="true">
+            <span class="de">Pagamento único</span>
+            <span class="valor">R$ 19,90</span>
+            <span class="unico">sem mensalidade</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= DOR ================= -->
+    <section aria-labelledby="dor-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="dor-titulo">Você reconhece alguma <span class="highlight">destas situações?</span></h2>
+        <div class="pain-grid">
+          <div class="pain-card">
+            <span class="pain-icon" style="background:#1565c0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20L12 4l7 16M7.6 14h8.8"/></svg></span>
+            <p>Seu filho reconhece poucas letras e você não sabe por onde começar a praticar em casa.</p>
+          </div>
+          <div class="pain-card">
+            <span class="pain-icon" style="background:#ef6c00"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <p>Você até tenta ajudar, mas falta material: montar atividade do zero toma um tempo que você não tem.</p>
+          </div>
+          <div class="pain-card">
+            <span class="pain-icon" style="background:#6a1b9a"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M11 18h2"/></svg></span>
+            <p>A tela ganha sempre: tablet e celular ocupam o tempo que poderia ser de desenho, letras e leitura.</p>
+          </div>
+          <div class="pain-card">
+            <span class="pain-icon" style="background:#2a9d3f"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V4H6.5A2.5 2.5 0 004 6.5z"/><path d="M4 19.5A2.5 2.5 0 006.5 22H20v-5"/></svg></span>
+            <p>A escola avança e você sente que um reforço em casa faria diferença — mas sem virar “aula chata” nem briga diária.</p>
+          </div>
+        </div>
+        <p class="pain-close">Se alguma dessas frases soa familiar, o problema provavelmente não é falta de vontade. <strong>É falta de material organizado</strong> e de um roteiro simples do que fazer a cada dia. É exatamente isso que o Evolution Kids entrega.</p>
+      </div>
+    </section>
+
+    <!-- ================= AMOSTRA ================= -->
+    <section class="samples" aria-labelledby="amostra-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="amostra-titulo">Veja páginas reais <span class="highlight">do material</span></h2>
+        <p class="section-sub">Nada de ilustração de propaganda: estas são páginas de verdade do PDF, do jeito que você vai imprimir. Toque em cada trilha para folhear a amostra.</p>
+        <div class="sample-viewer">
+          <div class="sample-stage">
+            <img id="sample-img" src="assets/amostra-coordenacao.png" alt="Página real do Evolution Kids: atividade de coordenação motora para seguir linhas retas tracejadas" width="595" height="842" />
+            <div class="sample-caption">
+              <p class="trilha" id="sample-title">Coordenação Motora</p>
+              <p class="desc" id="sample-desc">Atividade 1 — “Siga as linhas retas”: o traçado que prepara a mão para escrever.</p>
+            </div>
+          </div>
+          <div class="sample-tabs" role="tablist" aria-label="Amostras das trilhas">
+            <button type="button" class="sample-tab" role="tab" aria-selected="true"
+              data-src="assets/amostra-coordenacao.png"
+              data-alt="Página real do Evolution Kids: atividade de coordenação motora para seguir linhas retas tracejadas"
+              data-title="Coordenação Motora"
+              data-desc="Atividade 1 — “Siga as linhas retas”: o traçado que prepara a mão para escrever.">
+              <img src="assets/amostra-coordenacao.png" alt="" loading="lazy" />
+              <span><span class="t-nome">Coordenação Motora</span><br /><span class="t-desc">Traçados, formas e labirintos</span></span>
+            </button>
+            <button type="button" class="sample-tab" role="tab" aria-selected="false"
+              data-src="assets/amostra-sons.png"
+              data-alt="Página real do Evolution Kids: atividade de consciência fonológica para circular a palavra que começa com o som da letra M"
+              data-title="Consciência Fonológica"
+              data-desc="Atividade 35 — “Som inicial: M”: perceber o som das palavras antes de ler.">
+              <img src="assets/amostra-sons.png" alt="" loading="lazy" />
+              <span><span class="t-nome">Consciência Fonológica</span><br /><span class="t-desc">Rimas, sons iniciais e sílabas com palmas</span></span>
+            </button>
+            <button type="button" class="sample-tab" role="tab" aria-selected="false"
+              data-src="assets/amostra-vogais.png"
+              data-alt="Página real do Evolution Kids: atividade de vogais para completar palavras com a letra I"
+              data-title="Vogais"
+              data-desc="Atividade 75 — “Complete com I”: reconhecer e usar as vogais dentro das palavras.">
+              <img src="assets/amostra-vogais.png" alt="" loading="lazy" />
+              <span><span class="t-nome">Vogais</span><br /><span class="t-desc">A, E, I, O e U em palavras de verdade</span></span>
+            </button>
+            <button type="button" class="sample-tab" role="tab" aria-selected="false"
+              data-src="assets/amostra-alfabeto.png"
+              data-alt="Página real do Evolution Kids: caça à letra S, circulando palavras que começam com S"
+              data-title="Alfabeto"
+              data-desc="Atividade 115 — “Caça à letra S”: duas páginas para cada uma das 21 consoantes.">
+              <img src="assets/amostra-alfabeto.png" alt="" loading="lazy" />
+              <span><span class="t-nome">Alfabeto</span><br /><span class="t-desc">As 21 consoantes, letra por letra</span></span>
+            </button>
+            <button type="button" class="sample-tab" role="tab" aria-selected="false"
+              data-src="assets/amostra-silabas.png"
+              data-alt="Página real do Evolution Kids: atividade de sílabas para ler e circular a sílaba que o adulto falar"
+              data-title="Sílabas"
+              data-desc="Atividade 155 — “Leia e circule”: das sílabas às primeiras palavras e frases.">
+              <img src="assets/amostra-silabas.png" alt="" loading="lazy" />
+              <span><span class="t-nome">Sílabas</span><br /><span class="t-desc">Famílias silábicas e primeiras palavras</span></span>
+            </button>
+          </div>
+        </div>
+        <p class="sample-note">Páginas limpas, letras grandes, instruções curtas para o adulto ler em voz alta. Imprime bem colorido ou em preto e branco.</p>
+      </div>
+    </section>
+
+    <!-- ================= TRILHAS ================= -->
+    <section aria-labelledby="trilhas-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="trilhas-titulo">O que você recebe: <span class="highlight">7 trilhas progressivas</span></h2>
+        <p class="section-sub">Não são páginas soltas sem ordem. É uma sequência pensada: da mão que traça e do ouvido que percebe os sons, até sílabas, primeiras palavras e frases.</p>
+        <div class="trails-grid">
+          <article class="trail" style="--cor:#ef6c00">
+            <p class="num">30</p>
+            <h3>Coordenação Motora</h3>
+            <p>Traçados, curvas, zigue-zagues, formas, ligar pontos, labirintos e recorte — para preparar a mão para a escrita.</p>
+          </article>
+          <article class="trail" style="--cor:#6a1b9a">
+            <p class="num">30</p>
+            <h3>Consciência Fonológica</h3>
+            <p>Rimas, som inicial das palavras e sílabas com palmas — a base para entender que a fala vira escrita.</p>
+          </article>
+          <article class="trail" style="--cor:#c62828">
+            <p class="num">25</p>
+            <h3>Vogais</h3>
+            <p>Reconhecer, traçar maiúscula e minúscula e usar A, E, I, O e U em palavras — 5 atividades por vogal.</p>
+          </article>
+          <article class="trail" style="--cor:#1565c0">
+            <p class="num">42</p>
+            <h3>Alfabeto</h3>
+            <p>As 21 consoantes, duas páginas para cada letra: apresentação com palavras e caça à letra.</p>
+          </article>
+          <article class="trail" style="--cor:#2e7d32">
+            <p class="num">30</p>
+            <h3>Sílabas</h3>
+            <p>As famílias silábicas (BA-BE-BI-BO-BU, CA-CE-CI-CO-CU…) e exercícios de completar, ligar e montar palavras.</p>
+          </article>
+          <article class="trail" style="--cor:#00838f">
+            <p class="num">15</p>
+            <h3>Primeiras Palavras</h3>
+            <p>Ler e desenhar, identificar palavras e ler as primeiras frases — o momento em que a leitura acontece.</p>
+          </article>
+          <article class="trail" style="--cor:#ad1457">
+            <p class="num">8</p>
+            <h3>Números Iniciais</h3>
+            <p>Números de 1 a 10, contagem, ligar quantidade ao numeral e sequência.</p>
+          </article>
+          <article class="trail bonus" style="--cor:#ffb703">
+            <p class="num">+</p>
+            <h3>Também vem no PDF</h3>
+            <ul>
+              <li>Guia rápido para o adulto</li>
+              <li>Plano de uso de 30 dias, com estrelas para marcar o progresso</li>
+              <li>Certificado de conquista para imprimir e comemorar</li>
+            </ul>
+          </article>
+          <article class="trail" style="--cor:#ffb703">
+            <p class="num">180</p>
+            <h3>Atividades no total</h3>
+            <p>186 páginas em A4, para reimprimir as páginas favoritas quantas vezes quiser, no uso da sua família.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMO FUNCIONA ================= -->
+    <section class="how" aria-labelledby="como-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="como-titulo">Como funciona <span class="highlight">no dia a dia</span></h2>
+        <p class="section-sub">Não é um curso em vídeo para você assistir. É material de prática para a criança fazer com você ao lado, com lápis na mão.</p>
+        <div class="steps">
+          <div class="step" style="--cor:#1565c0">
+            <span class="bola">1</span>
+            <h3>Compre e baixe o PDF</h3>
+            <p>Acesso imediato após a confirmação do pagamento, direto no seu e-mail.</p>
+          </div>
+          <div class="step" style="--cor:#ef6c00">
+            <span class="bola">2</span>
+            <h3>Imprima as atividades do dia</h3>
+            <p>Siga o plano de 30 dias — ou escolha livremente pelas trilhas, no ritmo da criança.</p>
+          </div>
+          <div class="step" style="--cor:#6a1b9a">
+            <span class="bola">3</span>
+            <h3>Sente junto por 10 a 20 minutos</h3>
+            <p>Leia a instrução em voz alta e deixe a criança tentar. Elogie o esforço, não só o acerto.</p>
+          </div>
+          <div class="step" style="--cor:#2a9d3f">
+            <span class="bola">4</span>
+            <h3>Marque a estrela do dia</h3>
+            <p>Celebre cada conquista: um som reconhecido, uma sílaba lida, o nome tentado no papel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CARTA AOS PAIS ================= -->
+    <section aria-labelledby="carta-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="carta-titulo">Carta aos Pais</h2>
+        <p class="section-sub">Ensino tradicional, atualizado para a rotina da família de hoje: princípios e valores que você reconhece, método claro e atividades sem tela, feitas em casa, com você por perto.</p>
+        <div class="letter">
+          <span class="selo" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="#0a2463"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.3 5c3.4 0 5.3 3.6 3.7 6.7C19.5 16.1 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>
+          </span>
+          <p><strong>Queridos pais,</strong></p>
+          <p>O Evolution Kids nasceu de uma convicção simples: a alfabetização do seu filho não precisa ser terceirizada para uma tela. Ela pode acontecer na mesa da cozinha, em 10 a 20 minutos por dia, com você ao lado — do jeito que sempre funcionou, só que com material organizado para a rotina de hoje.</p>
+          <p>Aqui você encontra 180 atividades imprimíveis para crianças de 4 a 7 anos: coordenação motora, consciência dos sons, vogais, alfabeto, sílabas, primeiras palavras e números iniciais. Vem com um guia para o adulto e um plano de 30 dias, para você saber exatamente o que fazer em cada sessão, sem precisar ser professor.</p>
+          <p><strong>O que você pode esperar deste material:</strong></p>
+          <ul>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffb703" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><span><strong>Ensino tradicional e direto:</strong> letra, som, sílaba, palavra — sem rodeio e sem modismo.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffb703" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><span><strong>Princípios e valores tradicionais, atualizados:</strong> respeito, esforço, ordem e alegria de aprender, do jeito que a sua família já vive em casa.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffb703" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><span><strong>Linguagem clara e adequada à idade,</strong> sem linguagem neutra e sem qualquer conteúdo que induza escolhas que cabem à família, não ao material.</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="#ffb703" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><span><strong>Progresso no ritmo da criança,</strong> sem promessa milagrosa de prazo: constância vence pressa.</span></li>
+          </ul>
+          <p>E porque o mundo do seu filho vai falar inglês, o Evolution Kids já prepara o caminho: o nome, a familiaridade com letras e sons e, nas próximas fases, atividades que conduzem a criança ao inglês desde cedo, com a mesma base sólida.</p>
+          <p>Imprima, sente junto, celebre cada página. É assim que se constrói um leitor.</p>
+          <p class="assinatura">Com carinho,<br />Equipe Evolution Kids</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARA QUEM ================= -->
+    <section class="how" aria-labelledby="quem-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="quem-titulo">Para quem é — <span class="highlight">e para quem não é</span></h2>
+        <div class="who-grid">
+          <div class="who sim">
+            <h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="2"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg>É para você se…</h3>
+            <ul>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Tem criança de 4 a 7 anos em casa — ou atende crianças nessa faixa, como avó, avô ou professora.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Quer reforçar a alfabetização sem tela, com material pronto e organizado.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Prefere um roteiro de 30 dias a montar atividades sozinho, do zero, toda semana.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Valoriza ensino tradicional, princípios claros e tempo de qualidade ao lado do filho.</span></li>
+            </ul>
+          </div>
+          <div class="who nao">
+            <h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="2"/><path d="M9 9l6 6M15 9l-6 6"/></svg>Não é para você se…</h3>
+            <ul>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d90429" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Procura promessa de alfabetização em prazo garantido. Nenhum material sério promete resultado em X dias.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d90429" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Quer substituir a escola ou um acompanhamento profissional. Este kit reforça — não substitui.</span></li>
+              <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d90429" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Não pretende sentar junto da criança nas atividades. A presença do adulto é parte do método.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OFERTA ================= -->
+    <section class="offer" aria-labelledby="oferta-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="oferta-titulo">Comece hoje, por menos<br />que um lanche em família</h2>
+        <p class="section-sub">Pagamento único, sem mensalidade e sem renovação automática. O material é seu para imprimir quantas vezes quiser.</p>
+        <div class="offer-card">
+          <ul>
+            <li><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>180 atividades imprimíveis</strong> em 7 trilhas progressivas (186 páginas A4)</span></li>
+            <li><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>Plano de uso de 30 dias</strong> com estrelas de progresso</span></li>
+            <li><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>Guia rápido para o adulto</strong> conduzir cada sessão sem estresse</span></li>
+            <li><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>Certificado de conquista</strong> para imprimir e comemorar</span></li>
+            <li><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2a9d3f" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><strong>Acesso imediato</strong> ao PDF após a confirmação do pagamento</span></li>
+          </ul>
+          <p class="offer-price">
+            <span class="cifrao">R$</span> <span class="valor">19,90</span>
+            <span class="condicao">pagamento único · sem mensalidade</span>
+          </p>
+          <a class="cta" href="https://go.hotmart.com/A109083485G" target="_blank" rel="noopener">Quero começar hoje — R$ 19,90</a>
+          <span class="cta-note">Compra segura pela Hotmart · Pix, cartão e boleto</span>
+        </div>
+        <div class="guarantee">
+          <span class="selo-g" aria-hidden="true"><span><span class="n">7</span><span class="d">dias de<br />garantia</span></span></span>
+          <div>
+            <h3>Garantia incondicional de 7 dias</h3>
+            <p>Baixe, imprima e teste com seu filho. Se em até 7 dias você achar que o kit não serve para a sua família, basta pedir o reembolso e devolvemos 100% do valor, sem perguntas e sem burocracia. O risco é nosso, não seu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section aria-labelledby="faq-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="faq-titulo">Perguntas frequentes</h2>
+        <div class="faq">
+          <details>
+            <summary>Preciso de impressora colorida?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">Não. As páginas foram desenhadas para funcionar também em preto e branco. Colorido é só um charme a mais.</p>
+          </details>
+          <details>
+            <summary>Para que idade o kit serve?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">De 4 a 7 anos, aproximadamente. Crianças menores aproveitam mais as trilhas de coordenação motora, sons e vogais; as maiores avançam para sílabas, palavras e frases. O ritmo quem define é a criança.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo por dia preciso dedicar?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">O plano de 30 dias foi pensado para sessões de 10 a 20 minutos. Pouco tempo, com constância, funciona melhor do que uma tarde inteira de vez em quando.</p>
+          </details>
+          <details>
+            <summary>É um curso? Tem vídeos?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">Não. É um PDF de atividades imprimíveis com guia para o adulto. A ideia é justamente tirar a criança da tela.</p>
+          </details>
+          <details>
+            <summary>Posso imprimir mais de uma vez? Posso usar com dois filhos?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">Pode reimprimir quantas vezes quiser para uso da sua família, inclusive com mais de um filho. Para uso em sala de aula com várias crianças, fale com a gente sobre a licença para professoras.</p>
+          </details>
+          <details>
+            <summary>Como recebo o material?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">Após a confirmação do pagamento, você recebe o acesso para baixar o PDF na hora, no e-mail cadastrado na compra.</p>
+          </details>
+          <details>
+            <summary>E se eu não gostar?<span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></span></summary>
+            <p class="resposta">Você tem 7 dias de garantia com reembolso total, sem precisar justificar. Basta pedir pela Hotmart dentro do prazo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL ================= -->
+    <section class="final how" aria-labelledby="final-titulo">
+      <div class="wrap">
+        <h2 class="section-title" id="final-titulo">15 minutinhos ao lado do seu filho,<br />com o material certo na mesa</h2>
+        <p class="section-sub">Você não precisa montar atividade nenhuma, nem virar professor em casa. Precisa de material organizado, um roteiro de 30 dias e constância. O resto, a criança constrói página por página.</p>
+        <a class="cta" href="https://go.hotmart.com/A109083485G" target="_blank" rel="noopener">Baixar o Evolution Kids — R$ 19,90</a>
+        <p class="cta-note" style="margin-top:14px">Acesso imediato · Garantia de 7 dias · Pagamento único</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p class="nome">Evolution Kids</p>
+        <p>Produto digital em PDF. Material de prática para uso com acompanhamento de um adulto; não substitui a escola nem a avaliação de profissionais de educação ou saúde. Resultados variam de criança para criança — cada uma tem seu ritmo.</p>
+      </div>
+    </footer>
+
+    <!-- Barra fixa de compra (celular) -->
+    <div class="sticky-bar">
+      <div class="preco">
+        <span class="v">R$ 19,90</span><br />
+        <span class="c">pagamento único</span>
+      </div>
+      <a class="cta" href="https://go.hotmart.com/A109083485G" target="_blank" rel="noopener">Quero o Evolution Kids</a>
+    </div>
+
+    <script>
+      (function () {
+        var img = document.getElementById('sample-img');
+        var title = document.getElementById('sample-title');
+        var desc = document.getElementById('sample-desc');
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.sample-tab'));
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+            tab.setAttribute('aria-selected', 'true');
+            img.src = tab.getAttribute('data-src');
+            img.alt = tab.getAttribute('data-alt');
+            title.textContent = tab.getAttribute('data-title');
+            desc.textContent = tab.getAttribute('data-desc');
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
